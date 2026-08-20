@@ -7,5 +7,6 @@ A couple of things about me:
 3. I turn results into tools and briefs that decision-makers use.
 4. I am currently working on a project that measures how well text-based instruments recover a politician's ideological position.
 5. I am learning to integrate confound correction and blind-evaluation harnesses into analysis pipelines.
+6. I am getting back into using my Github to publish my personal projects after an extended hiatus.
 
 Please reach out on my [LinkedIn]{https://www.linkedin.com/in/ryanripper/}!
