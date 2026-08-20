@@ -2,10 +2,11 @@
 
 A couple of things about me:
 
-1. I seek projects that leverage machine learning and LLM augmentation with careful causal inference.
-2. I turn results into tools and briefs that decision-makers use.
-3. I am currently working on a project that measures how well text-based instruments recover a politician's ideological position.
-4. I am currently learning to improve my software engineering hygiene.
+1. I am originally from Anaheim, now living in Los Angeles.
+2. I seek projects that leverage machine learning and LLM augmentation with careful causal inference.
+3. I turn results into tools and briefs that decision-makers use.
+4. I am currently working on a project that measures how well text-based instruments recover a politician's ideological position.
+5. I am currently learning to improve my software engineering hygiene.
 
 Please reach me on my <a href="https://www.linkedin.com/in/ryanripper/" target="_blank">LinkedIn</a>!
 
