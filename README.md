@@ -9,4 +9,4 @@ A couple of things about me:
 5. I am learning to integrate confound correction and blind-evaluation harnesses into analysis pipelines.
 6. I am getting back into using my Github to publish my personal projects after an extended hiatus.
 
-Please reach out on my [LinkedIn]{https://www.linkedin.com/in/ryanripper/}!
+Please reach out on my [https://www.linkedin.com/in/ryanripper/]{LinkedIn}!
