@@ -9,4 +9,9 @@ A couple of things about me:
 5. I am learning to integrate confound correction and blind-evaluation harnesses into analysis pipelines.
 6. I am getting back into using my Github to publish my personal projects after an extended hiatus.
 
+Check out my Streamlit applications:
+
+1. [Simulation of Reaction-Diffusion Equation in Streamlit Application](https://ryanripper-pdesimulationsummer2022.streamlit.app)
+2. [National Security Agency Cybersecurity Collaboration Center: Identifying Centers of Technology Sectors Across the Globe](https://ryanripper-nsamaptechnologycenterssummer2022.streamlit.app)
+
 Please reach out on my [LinkedIn](https://www.linkedin.com/in/ryanripper/)!
