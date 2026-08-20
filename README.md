@@ -7,7 +7,7 @@ A couple of things about me:
 3. I am currently working on a project that measures how well text-based instruments recover a politician's ideological position.
 4. I am currently learning to improve my software engineering hygiene.
 
-Please reach me on my [LinkedIn](https://www.linkedin.com/in/ryanripper/){:target="_blank"}!
+Please reach me on my <a href="https://www.linkedin.com/in/ryanripper/" target="_blank">LinkedIn</a>!
 
 <!--
 **ryanripper/ryanripper** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
